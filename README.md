@@ -1,4 +1,8 @@
-## Hi there 👋
+## It's Minty!! 
+Hi everyone!!
+
+## Koi.
+<img src="koi/koi.gif" width="256" alt="My koi" />
 
 <!--
 **verymintyfresh/verymintyfresh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
