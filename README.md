@@ -1,4 +1,4 @@
-## It's Minty!! 
+## It's Minty!! 💚
 Hi everyone!!
 
 ## Koi.
